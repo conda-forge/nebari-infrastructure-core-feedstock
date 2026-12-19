@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.19.0"
+  version: "0.20.0"
   go_mod: github.com/nebari-dev/nebari-infrastructure-core
   ldflags: "-s -w -X ${{ go_mod }}/internal/cli.version=${{ version }}"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/nebari-dev/nebari-infrastructure-core/releases/download/v${{ version }}/nebari-infrastructure-core-${{ version }}-source.tar.gz
-  sha256: e759017ae046ba44e5b0c1b60f964199a4118ee3c6275d5d5eec97af8ca35d26
+  sha256: f02cdd72574105a0b226384d886c4da42374a2bb2c06973455317ddbf6126457
 
 build:
   number: 0
